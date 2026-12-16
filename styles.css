@@ -57,3 +57,12 @@ footer .social a{padding:4px 14px;font-size:.95rem}
 .pix code{display:block;word-break:break-all;background:var(--paper);border:2px solid var(--line);border-radius:12px;padding:10px;margin:8px 0;font-size:.95rem}
 .pix img{max-width:200px;height:auto;border-radius:12px;display:block;margin:10px 0}
 @media(max-width:820px){.ext .cols{grid-template-columns:1fr}}
+.tblwrap{overflow-x:auto;margin:16px 0}
+.post table{width:100%;border-collapse:collapse;font-size:1rem}
+.post th,.post td{text-align:left;padding:12px 14px;border-bottom:2px solid var(--line);vertical-align:top}
+.post th{background:var(--green-l)}.post td:first-child{font-weight:700;width:30%}
+.flow{display:flex;flex-direction:column;align-items:center;margin:24px 0}
+.flow .lvl{width:100%;max-width:520px;background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px 20px;text-align:center;font-family:Fredoka,sans-serif;font-weight:600;font-size:1.15rem}
+.flow .lvl small{display:block;font-family:Nunito,sans-serif;font-weight:400;color:var(--muted);font-size:.95rem}
+.flow .lvl.a{background:var(--green);color:#fff}.flow .lvl.a small{color:#e6f7ef}
+.flow .arr{font-size:1.4rem;color:var(--orange);line-height:1.3}
